@@ -1,16 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0",
-  "apk": "OrbitaVR-2.0.apk",
+  "versionCode": 15,
+  "versionName": "2.1",
+  "apk": "OrbitaVR-2.1.apk",
   "size": "23 MB",
-  "sizeBytes": 24414247,
+  "sizeBytes": 24422439,
   "auto": true,
   "date": "2026-12-04",
   "notes": [
-    "Atualização de Natal (até 10 de janeiro de 2027)",
-    "Novo ambiente Vila de Natal: neve caindo, árvore enfeitada, casinhas e boneco de neve",
-    "Jogo de Natal Pega-Presentes na Loja",
-    "Pisca-pisca na barra, neve no mundo real e música de Natal (dá para desligar)",
-    "Contagem para o Natal e fogos na virada do ano"
+    "Casa VR chegou na Loja: toque em Instalar e ele baixa de verdade (13,7 MB)",
+    "Nada do Casa VR vem dentro do app; dá para cancelar ou remover quando quiser",
+    "Abre direto no modo VR, sem tela de início; Sair ou Voltar levam de volta ao Órbita",
+    "Tudo da 2.0: atualização de Natal até 10 de janeiro"
   ]
 }

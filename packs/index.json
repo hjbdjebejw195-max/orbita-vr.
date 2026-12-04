@@ -85,5 +85,89 @@
    "bytes": 3214,
    "sha256": "6daff97c45840103d743007b18370036c17596933ab65df70ea8dcc0bfe93d97"
   }
+ },
+ "apps": {
+  "casa": {
+   "v": 1,
+   "entry": "index.html",
+   "bytes": 14335468,
+   "size": 28519394,
+   "files": [
+    {
+     "path": "LICENCAS.txt",
+     "src": "apps/casa/1/LICENCAS.txt.gz",
+     "gz": true,
+     "bytes": 167,
+     "size": 179,
+     "sha256": "192930acca1550b532171b360ead6d89bcb371c44c6a636356eff25b8441188a"
+    },
+    {
+     "path": "casa.js",
+     "src": "apps/casa/1/casa.js.gz",
+     "gz": true,
+     "bytes": 515400,
+     "size": 1277420,
+     "sha256": "5135939bf192f1c8a6ab65b71e996f92f76f700fef0bfb3986cff469f9e9f68a"
+    },
+    {
+     "path": "index.html",
+     "src": "apps/casa/1/index.html.gz",
+     "gz": true,
+     "bytes": 107044,
+     "size": 148026,
+     "sha256": "8d2fde436fa3e69bc64811dfbb3a8bd5ef121fe3de9c418c6b74b4c7bb6ba3f6"
+    },
+    {
+     "path": "mp/vision_bundle.mjs",
+     "src": "apps/casa/1/mp/vision_bundle.mjs.gz",
+     "gz": true,
+     "bytes": 39843,
+     "size": 136870,
+     "sha256": "a03cc36b757ea7062c0e32ff01548ec317246070dca5380568076b88ee79bff1"
+    },
+    {
+     "path": "mp/wasm/vision_wasm_internal.js",
+     "src": "apps/casa/1/mp/wasm/vision_wasm_internal.js.gz",
+     "gz": true,
+     "bytes": 52575,
+     "size": 209826,
+     "sha256": "79eba335c562d33bae155d901abada9385a6c3e33a9308e0f651749de27718e7"
+    },
+    {
+     "path": "mp/wasm/vision_wasm_internal.wasm",
+     "src": "apps/casa/1/mp/wasm/vision_wasm_internal.wasm.gz",
+     "gz": true,
+     "bytes": 2876020,
+     "size": 9423986,
+     "sha256": "a7f7f3b36e59a7a89b472c33a03ea8cdc7ea992fe70404797ec8ecd37c73022a"
+    },
+    {
+     "path": "mp/wasm/vision_wasm_nosimd_internal.js",
+     "src": "apps/casa/1/mp/wasm/vision_wasm_nosimd_internal.js.gz",
+     "gz": true,
+     "bytes": 52534,
+     "size": 209735,
+     "sha256": "4870775ff65ea1c0b1f9712f831ff0b9cbef8e95104196074ed0173befa86b42"
+    },
+    {
+     "path": "mp/wasm/vision_wasm_nosimd_internal.wasm",
+     "src": "apps/casa/1/mp/wasm/vision_wasm_nosimd_internal.wasm.gz",
+     "gz": true,
+     "bytes": 2872780,
+     "size": 9294247,
+     "sha256": "3321551bdf8e7c52a380263e826d2a9518552c89b02c19329e9af50b58a3fc7c"
+    },
+    {
+     "path": "mp/hand_landmarker.task",
+     "url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+     "gz": false,
+     "bytes": 7819105,
+     "size": 7819105,
+     "sha256": null,
+     "min": 4000000,
+     "magic": "PK"
+    }
+   ]
+  }
  }
 }
