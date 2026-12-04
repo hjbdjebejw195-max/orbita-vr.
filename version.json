@@ -1,17 +1,16 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5",
-  "apk": "OrbitaVR-1.5.apk",
+  "versionCode": 10,
+  "versionName": "1.6",
+  "apk": "OrbitaVR-1.6.apk",
   "size": "23 MB",
-  "sizeBytes": 24385507,
+  "sizeBytes": 24397863,
   "auto": true,
   "date": "2026-12-03",
   "notes": [
-    "6 jogos novos na Loja: Defesa Orbital, Cesta Orbital, Boliche Estelar, Acerte o Robô, Memória Cósmica e Labirinto",
-    "Ambientes muito mais bonitos (céu, água e montanhas) e o Mirante sem grama aparecendo no deck",
-    "Atualiza sozinho: baixa no Wi-Fi e instala quando você sai do app",
-    "Botão de atualizar bem visível na tela inicial e nas Configurações",
-    "Sua voz nas gravações, sem limite de tempo, e vídeos longos salvos sem travar",
-    "Loja com download de verdade: o app vem com 2 jogos e você baixa os outros"
+    "Navegador: abra sites de verdade dentro do VR, com vídeo e som",
+    "Até 3 telas ao mesmo tempo, espalhe pela casa como monitores",
+    "Teclado do VR para digitar sites, buscas e campos das páginas",
+    "Mude o tamanho de qualquer janela pela alça no canto",
+    "Tudo da 1.5: 6 jogos novos, ambientes novos e atualização automática"
   ]
 }
