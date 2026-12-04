@@ -161,6 +161,7 @@
      "path": "mp/hand_landmarker.task",
      "url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
      "gz": false,
+     "opt": true,
      "bytes": 7819105,
      "size": 7819105,
      "sha256": null,

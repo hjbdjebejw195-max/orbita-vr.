@@ -1,15 +1,15 @@
 {
-  "versionCode": 15,
-  "versionName": "2.1",
-  "apk": "OrbitaVR-2.1.apk",
+  "versionCode": 16,
+  "versionName": "2.2",
+  "apk": "OrbitaVR-2.2.apk",
   "size": "23 MB",
-  "sizeBytes": 24422439,
+  "sizeBytes": 24426535,
   "auto": true,
   "date": "2026-12-04",
   "notes": [
-    "Casa VR chegou na Loja: toque em Instalar e ele baixa de verdade (13,7 MB)",
-    "Nada do Casa VR vem dentro do app; dá para cancelar ou remover quando quiser",
-    "Abre direto no modo VR, sem tela de início; Sair ou Voltar levam de volta ao Órbita",
-    "Tudo da 2.0: atualização de Natal até 10 de janeiro"
+    "Instalação do Casa VR mais resistente: se a internet cair, continua de onde parou",
+    "Precisa de menos espaço livre para instalar",
+    "Se o modelo das mãos não baixar, o Casa VR instala mesmo assim e busca quando abrir",
+    "Quando dá erro, a mensagem fica na tela com o motivo e o botão Tentar de novo"
   ]
 }
