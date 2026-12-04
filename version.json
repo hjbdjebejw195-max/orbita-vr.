@@ -1,15 +1,15 @@
 {
-  "versionCode": 16,
-  "versionName": "2.2",
-  "apk": "OrbitaVR-2.2.apk",
+  "versionCode": 17,
+  "versionName": "2.3",
+  "apk": "OrbitaVR-2.3.apk",
   "size": "23 MB",
   "sizeBytes": 24426535,
   "auto": true,
   "date": "2026-12-04",
   "notes": [
-    "Instalação do Casa VR mais resistente: se a internet cair, continua de onde parou",
-    "Precisa de menos espaço livre para instalar",
-    "Se o modelo das mãos não baixar, o Casa VR instala mesmo assim e busca quando abrir",
-    "Quando dá erro, a mensagem fica na tela com o motivo e o botão Tentar de novo"
+    "Casa VR: salvar foto e vídeo agora vai de verdade para a galeria do celular",
+    "Casa VR: o botão Voltar do celular fecha o menu ou pergunta se quer sair, como no jogo original",
+    "Casa VR: sem o erro de tela cheia ao abrir",
+    "Casa VR se atualiza sozinho no Wi-Fi (nos dados móveis aparece Atualizar na Loja)"
   ]
 }

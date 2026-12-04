@@ -88,14 +88,14 @@
  },
  "apps": {
   "casa": {
-   "v": 1,
+   "v": 2,
    "entry": "index.html",
-   "bytes": 14335468,
-   "size": 28519394,
+   "bytes": 14335769,
+   "size": 28519930,
    "files": [
     {
      "path": "LICENCAS.txt",
-     "src": "apps/casa/1/LICENCAS.txt.gz",
+     "src": "apps/casa/2/LICENCAS.txt.gz",
      "gz": true,
      "bytes": 167,
      "size": 179,
@@ -103,23 +103,23 @@
     },
     {
      "path": "casa.js",
-     "src": "apps/casa/1/casa.js.gz",
+     "src": "apps/casa/2/casa.js.gz",
      "gz": true,
-     "bytes": 515400,
-     "size": 1277420,
-     "sha256": "5135939bf192f1c8a6ab65b71e996f92f76f700fef0bfb3986cff469f9e9f68a"
+     "bytes": 515402,
+     "size": 1277442,
+     "sha256": "aad39bfc258ffd5734c9a83ec7e0fa4c3055ca72e8a003aa90769df0d8716c98"
     },
     {
      "path": "index.html",
-     "src": "apps/casa/1/index.html.gz",
+     "src": "apps/casa/2/index.html.gz",
      "gz": true,
-     "bytes": 107044,
-     "size": 148026,
-     "sha256": "8d2fde436fa3e69bc64811dfbb3a8bd5ef121fe3de9c418c6b74b4c7bb6ba3f6"
+     "bytes": 107343,
+     "size": 148540,
+     "sha256": "621ae487feaf531ad014d160049e94488bfd2fa9dcb1dd57900d5d96177652c5"
     },
     {
      "path": "mp/vision_bundle.mjs",
-     "src": "apps/casa/1/mp/vision_bundle.mjs.gz",
+     "src": "apps/casa/2/mp/vision_bundle.mjs.gz",
      "gz": true,
      "bytes": 39843,
      "size": 136870,
@@ -127,7 +127,7 @@
     },
     {
      "path": "mp/wasm/vision_wasm_internal.js",
-     "src": "apps/casa/1/mp/wasm/vision_wasm_internal.js.gz",
+     "src": "apps/casa/2/mp/wasm/vision_wasm_internal.js.gz",
      "gz": true,
      "bytes": 52575,
      "size": 209826,
@@ -135,7 +135,7 @@
     },
     {
      "path": "mp/wasm/vision_wasm_internal.wasm",
-     "src": "apps/casa/1/mp/wasm/vision_wasm_internal.wasm.gz",
+     "src": "apps/casa/2/mp/wasm/vision_wasm_internal.wasm.gz",
      "gz": true,
      "bytes": 2876020,
      "size": 9423986,
@@ -143,7 +143,7 @@
     },
     {
      "path": "mp/wasm/vision_wasm_nosimd_internal.js",
-     "src": "apps/casa/1/mp/wasm/vision_wasm_nosimd_internal.js.gz",
+     "src": "apps/casa/2/mp/wasm/vision_wasm_nosimd_internal.js.gz",
      "gz": true,
      "bytes": 52534,
      "size": 209735,
@@ -151,7 +151,7 @@
     },
     {
      "path": "mp/wasm/vision_wasm_nosimd_internal.wasm",
-     "src": "apps/casa/1/mp/wasm/vision_wasm_nosimd_internal.wasm.gz",
+     "src": "apps/casa/2/mp/wasm/vision_wasm_nosimd_internal.wasm.gz",
      "gz": true,
      "bytes": 2872780,
      "size": 9294247,
