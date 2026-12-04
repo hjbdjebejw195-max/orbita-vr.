@@ -1,16 +1,16 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7",
-  "apk": "OrbitaVR-1.7.apk",
+  "versionCode": 12,
+  "versionName": "1.8",
+  "apk": "OrbitaVR-1.8.apk",
   "size": "23 MB",
-  "sizeBytes": 24401959,
+  "sizeBytes": 24406055,
   "auto": true,
   "date": "2026-12-04",
   "notes": [
-    "Pessoas de verdade: seus contatos do celular, com ligar e mandar mensagem",
-    "Câmera real: espelhar na TV, tirar foto e gravar vídeo com sua voz",
-    "Gráficos mais realistas: reflexos de luz nos ambientes e mãos mais naturais",
-    "Bateria e sinal de verdade na barra, sem avisos de demonstração",
-    "Loja mais limpa, sem notas inventadas"
+    "Área de transferência no teclado do VR: tudo o que você copia aparece embaixo do teclado",
+    "Toque num item copiado para colar no site, na busca ou em qualquer campo",
+    "Botão Copiar: copia o texto selecionado na página, o que você digitou ou o link",
+    "Também aparece o que você copiou em outros apps do celular",
+    "Tudo da 1.7: contatos de verdade, câmera real e gráficos mais realistas"
   ]
 }
