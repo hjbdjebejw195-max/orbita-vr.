@@ -1,16 +1,15 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8",
-  "apk": "OrbitaVR-1.8.apk",
+  "versionCode": 13,
+  "versionName": "1.9",
+  "apk": "OrbitaVR-1.9.apk",
   "size": "23 MB",
   "sizeBytes": 24406055,
   "auto": true,
   "date": "2026-12-04",
   "notes": [
-    "Área de transferência no teclado do VR: tudo o que você copia aparece embaixo do teclado",
-    "Toque num item copiado para colar no site, na busca ou em qualquer campo",
-    "Botão Copiar: copia o texto selecionado na página, o que você digitou ou o link",
-    "Também aparece o que você copiou em outros apps do celular",
-    "Tudo da 1.7: contatos de verdade, câmera real e gráficos mais realistas"
+    "Antes de ligar ou mandar mensagem, o Órbita pergunta se você tem certeza",
+    "Desconecte os contatos quando quiser, pelo botão em Pessoas",
+    "Conecte de novo a qualquer hora com Conectar contatos",
+    "Tudo da 1.8: área de transferência embaixo do teclado do VR"
   ]
 }
