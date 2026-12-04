@@ -1,13 +1,17 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.2",
-  "apk": "OrbitaVR-1.4.2.apk",
-  "size": "24 MB",
-  "date": "2026-12-02",
+  "versionCode": 9,
+  "versionName": "1.5",
+  "apk": "OrbitaVR-1.5.apk",
+  "size": "23 MB",
+  "sizeBytes": 24385507,
+  "auto": true,
+  "date": "2026-12-03",
   "notes": [
-    "Ritmo Lâmina não sai mais do compasso depois de pausar",
-    "Pega Tudo: Recomeçar solta tudo e o painel não corta mais",
-    "Menos memória usada ao trocar de jogo",
-    "Textos que cortavam agora cabem (Loja, Câmera, Cinema, barra do jogo)"
+    "6 jogos novos na Loja: Defesa Orbital, Cesta Orbital, Boliche Estelar, Acerte o Robô, Memória Cósmica e Labirinto",
+    "Ambientes muito mais bonitos (céu, água e montanhas) e o Mirante sem grama aparecendo no deck",
+    "Atualiza sozinho: baixa no Wi-Fi e instala quando você sai do app",
+    "Botão de atualizar bem visível na tela inicial e nas Configurações",
+    "Sua voz nas gravações, sem limite de tempo, e vídeos longos salvos sem travar",
+    "Loja com download de verdade: o app vem com 2 jogos e você baixa os outros"
   ]
 }

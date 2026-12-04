@@ -1,0 +1,83 @@
+{
+ "format": 1,
+ "packs": {
+  "basquete": {
+   "v": 1,
+   "file": "basquete-1.js",
+   "bytes": 9682,
+   "sha256": "c4953bae4c4010dc0485ead1df592b4eb0467181a2152698e963590a0fdd57fc"
+  },
+  "boliche": {
+   "v": 1,
+   "file": "boliche-1.js",
+   "bytes": 10497,
+   "sha256": "44328fdd49bb68c6a07cb93278045f64961cada765d673da0e7344684685036e"
+  },
+  "cinema": {
+   "v": 1,
+   "file": "cinema-1.js",
+   "bytes": 8293,
+   "sha256": "f5943f6e7a98d8d02a1eacfc12f899cf430fbc63a0999c867139a85ebab4e180"
+  },
+  "corrida": {
+   "v": 1,
+   "file": "corrida-1.js",
+   "bytes": 6785,
+   "sha256": "b3d2b6f1d05ac885dd9503d4bd3f638f1eda5535636fe8ac157b954d1bb1c29a"
+  },
+  "defesa": {
+   "v": 1,
+   "file": "defesa-1.js",
+   "bytes": 6562,
+   "sha256": "581fb3e72db2960bbd9a3a0373205d757912aec989cb908963314f6bdb4058b6"
+  },
+  "golfe": {
+   "v": 1,
+   "file": "golfe-1.js",
+   "bytes": 7015,
+   "sha256": "9081a36e25b0d4502a0006e600ecd080de52fcf9c440b25747a35f4b04022133"
+  },
+  "labirinto": {
+   "v": 1,
+   "file": "labirinto-1.js",
+   "bytes": 6479,
+   "sha256": "6f4defbaba2e22670cff13ead0e3ca2fadf24254a754d38f8fd11ae52bf662ed"
+  },
+  "memoria": {
+   "v": 1,
+   "file": "memoria-1.js",
+   "bytes": 8342,
+   "sha256": "59f596a8c3c7520e2ac497ef4059726640389064d8e126739d3ace320e89df67"
+  },
+  "pegatudo": {
+   "v": 1,
+   "file": "pegatudo-1.js",
+   "bytes": 12222,
+   "sha256": "3fbaf140669cc73b7d3992d69a7a10f40df686f0dbc18fb794556ac0df41e82d"
+  },
+  "pintura": {
+   "v": 1,
+   "file": "pintura-1.js",
+   "bytes": 5065,
+   "sha256": "8a9bd68cb0c23611380297fdc3a585908f821a2eb4e023f2a550b471c837b390"
+  },
+  "ritmo": {
+   "v": 1,
+   "file": "ritmo-1.js",
+   "bytes": 7869,
+   "sha256": "991d0cf767742eb49ca7dfd2f24dcab7317a1a0c9775721ac696a671ae88433c"
+  },
+  "robo": {
+   "v": 1,
+   "file": "robo-1.js",
+   "bytes": 5235,
+   "sha256": "3dd4df3bafcd9d65162182a18b2564d9953ba1c7e58bd85261395228066bdc7f"
+  },
+  "tiro": {
+   "v": 1,
+   "file": "tiro-1.js",
+   "bytes": 3214,
+   "sha256": "6daff97c45840103d743007b18370036c17596933ab65df70ea8dcc0bfe93d97"
+  }
+ }
+}
