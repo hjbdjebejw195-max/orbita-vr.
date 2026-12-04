@@ -8,4 +8,3 @@ baixa e instala o APK por cima, sem perder seus jogos, fotos e ajustes.
 
 - `version.json` — versão mais recente e novidades
 - `OrbitaVR-<versão>.apk` — app Android
-- `OrbitaVR.html` — versão para abrir no Chrome
