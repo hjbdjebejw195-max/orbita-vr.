@@ -1,16 +1,16 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6",
-  "apk": "OrbitaVR-1.6.apk",
+  "versionCode": 11,
+  "versionName": "1.7",
+  "apk": "OrbitaVR-1.7.apk",
   "size": "23 MB",
-  "sizeBytes": 24397863,
+  "sizeBytes": 24401959,
   "auto": true,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "notes": [
-    "Navegador: abra sites de verdade dentro do VR, com vídeo e som",
-    "Até 3 telas ao mesmo tempo, espalhe pela casa como monitores",
-    "Teclado do VR para digitar sites, buscas e campos das páginas",
-    "Mude o tamanho de qualquer janela pela alça no canto",
-    "Tudo da 1.5: 6 jogos novos, ambientes novos e atualização automática"
+    "Pessoas de verdade: seus contatos do celular, com ligar e mandar mensagem",
+    "Câmera real: espelhar na TV, tirar foto e gravar vídeo com sua voz",
+    "Gráficos mais realistas: reflexos de luz nos ambientes e mãos mais naturais",
+    "Bateria e sinal de verdade na barra, sem avisos de demonstração",
+    "Loja mais limpa, sem notas inventadas"
   ]
 }
