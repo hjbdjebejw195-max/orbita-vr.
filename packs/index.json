@@ -61,6 +61,12 @@
    "bytes": 5065,
    "sha256": "8a9bd68cb0c23611380297fdc3a585908f821a2eb4e023f2a550b471c837b390"
   },
+  "presentes": {
+   "v": 1,
+   "file": "presentes-1.js",
+   "bytes": 7406,
+   "sha256": "8fb55e53e88622e03753cd99e083af4d66e4d39de8d35e13a38cb63edf92a33a"
+  },
   "ritmo": {
    "v": 1,
    "file": "ritmo-1.js",
