@@ -1,15 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "2.3",
-  "apk": "OrbitaVR-2.3.apk",
+  "versionCode": 18,
+  "versionName": "2.4",
+  "apk": "OrbitaVR-2.4.apk",
   "size": "23 MB",
   "sizeBytes": 24426535,
   "auto": true,
   "date": "2026-12-04",
   "notes": [
-    "Casa VR: salvar foto e vídeo agora vai de verdade para a galeria do celular",
-    "Casa VR: o botão Voltar do celular fecha o menu ou pergunta se quer sair, como no jogo original",
-    "Casa VR: sem o erro de tela cheia ao abrir",
-    "Casa VR se atualiza sozinho no Wi-Fi (nos dados móveis aparece Atualizar na Loja)"
+    "Casa VR agora mostra que está em versão beta: selo BETA na Loja e na Biblioteca",
+    "Antes de abrir o Casa VR aparece um aviso de que o jogo ainda está em teste",
+    "Dentro do Casa VR: selo BETA no menu e aviso ao entrar"
   ]
 }
