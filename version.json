@@ -1,14 +1,14 @@
 {
-  "versionCode": 18,
-  "versionName": "2.4",
-  "apk": "OrbitaVR-2.4.apk",
+  "versionCode": 19,
+  "versionName": "2.5",
+  "apk": "OrbitaVR-2.5.apk",
   "size": "23 MB",
-  "sizeBytes": 24426535,
+  "sizeBytes": 24430700,
   "auto": true,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "notes": [
-    "Casa VR agora mostra que está em versão beta: selo BETA na Loja e na Biblioteca",
-    "Antes de abrir o Casa VR aparece um aviso de que o jogo ainda está em teste",
-    "Dentro do Casa VR: selo BETA no menu e aviso ao entrar"
+    "Atualizações do Casa VR agora baixam só o que mudou (bem menos internet)",
+    "Licenças de código aberto completas dentro do app e do Casa VR",
+    "Casa VR continua em versão beta, com o aviso antes de abrir"
   ]
 }

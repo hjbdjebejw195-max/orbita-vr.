@@ -88,74 +88,82 @@
  },
  "apps": {
   "casa": {
-   "v": 3,
+   "v": 4,
    "entry": "index.html",
-   "bytes": 14335979,
-   "size": 28520319,
+   "bytes": 14340459,
+   "size": 28533209,
    "files": [
     {
      "path": "LICENCAS.txt",
-     "src": "apps/casa/3/LICENCAS.txt.gz",
+     "src": "apps/casa/4/LICENCAS.txt.gz",
      "gz": true,
-     "bytes": 167,
-     "size": 179,
-     "sha256": "192930acca1550b532171b360ead6d89bcb371c44c6a636356eff25b8441188a"
+     "bytes": 4647,
+     "size": 13069,
+     "sha256": "58898061f902f290aa0e83a7d575b31722b2d49b426676b5a5d5633110c7f2ec",
+     "rawSha": "68b32d12ac26913b4473f1a119e679a35893956c62ac1703b4e25420bb4e9502"
     },
     {
      "path": "casa.js",
-     "src": "apps/casa/3/casa.js.gz",
+     "src": "apps/casa/4/casa.js.gz",
      "gz": true,
      "bytes": 515612,
      "size": 1277831,
-     "sha256": "8d777f2448e2aabf8f297a19b032f441f35bc31c3900c1e9d0eb58c633f038f1"
+     "sha256": "8d777f2448e2aabf8f297a19b032f441f35bc31c3900c1e9d0eb58c633f038f1",
+     "rawSha": "b3b455026c3bf3f0e6bf7cbad59739169e8a110e8becd388760c0859f6c04398"
     },
     {
      "path": "index.html",
-     "src": "apps/casa/3/index.html.gz",
+     "src": "apps/casa/4/index.html.gz",
      "gz": true,
      "bytes": 107343,
      "size": 148540,
-     "sha256": "621ae487feaf531ad014d160049e94488bfd2fa9dcb1dd57900d5d96177652c5"
+     "sha256": "621ae487feaf531ad014d160049e94488bfd2fa9dcb1dd57900d5d96177652c5",
+     "rawSha": "e7a452347035854192c2b39d1d16449ab520623e0e3ba892fd3e7955aa7b24e8"
     },
     {
      "path": "mp/vision_bundle.mjs",
-     "src": "apps/casa/3/mp/vision_bundle.mjs.gz",
+     "src": "apps/casa/4/mp/vision_bundle.mjs.gz",
      "gz": true,
      "bytes": 39843,
      "size": 136870,
-     "sha256": "a03cc36b757ea7062c0e32ff01548ec317246070dca5380568076b88ee79bff1"
+     "sha256": "a03cc36b757ea7062c0e32ff01548ec317246070dca5380568076b88ee79bff1",
+     "rawSha": "e77f281f9619150d937023c355bae170e9120e3b9e43f1e23a2a7bee07197669"
     },
     {
      "path": "mp/wasm/vision_wasm_internal.js",
-     "src": "apps/casa/3/mp/wasm/vision_wasm_internal.js.gz",
+     "src": "apps/casa/4/mp/wasm/vision_wasm_internal.js.gz",
      "gz": true,
      "bytes": 52575,
      "size": 209826,
-     "sha256": "79eba335c562d33bae155d901abada9385a6c3e33a9308e0f651749de27718e7"
+     "sha256": "79eba335c562d33bae155d901abada9385a6c3e33a9308e0f651749de27718e7",
+     "rawSha": "9440cf0cc0cea21800e31581ec32aeedcc5fbf9df4509796bbc7d3f99e52ab9c"
     },
     {
      "path": "mp/wasm/vision_wasm_internal.wasm",
-     "src": "apps/casa/3/mp/wasm/vision_wasm_internal.wasm.gz",
+     "src": "apps/casa/4/mp/wasm/vision_wasm_internal.wasm.gz",
      "gz": true,
      "bytes": 2876020,
      "size": 9423986,
-     "sha256": "a7f7f3b36e59a7a89b472c33a03ea8cdc7ea992fe70404797ec8ecd37c73022a"
+     "sha256": "a7f7f3b36e59a7a89b472c33a03ea8cdc7ea992fe70404797ec8ecd37c73022a",
+     "rawSha": "f82a8e6c05e08a44cc9f9e7ec5f845935bcbb1b1500ebe8c2f4812fb4e2917dc"
     },
     {
      "path": "mp/wasm/vision_wasm_nosimd_internal.js",
-     "src": "apps/casa/3/mp/wasm/vision_wasm_nosimd_internal.js.gz",
+     "src": "apps/casa/4/mp/wasm/vision_wasm_nosimd_internal.js.gz",
      "gz": true,
      "bytes": 52534,
      "size": 209735,
-     "sha256": "4870775ff65ea1c0b1f9712f831ff0b9cbef8e95104196074ed0173befa86b42"
+     "sha256": "4870775ff65ea1c0b1f9712f831ff0b9cbef8e95104196074ed0173befa86b42",
+     "rawSha": "abe9b6fbeaf86fcb53a5edce3926c82ccb0619e18fed4d9d9ce561ee7f55e054"
     },
     {
      "path": "mp/wasm/vision_wasm_nosimd_internal.wasm",
-     "src": "apps/casa/3/mp/wasm/vision_wasm_nosimd_internal.wasm.gz",
+     "src": "apps/casa/4/mp/wasm/vision_wasm_nosimd_internal.wasm.gz",
      "gz": true,
      "bytes": 2872780,
      "size": 9294247,
-     "sha256": "3321551bdf8e7c52a380263e826d2a9518552c89b02c19329e9af50b58a3fc7c"
+     "sha256": "3321551bdf8e7c52a380263e826d2a9518552c89b02c19329e9af50b58a3fc7c",
+     "rawSha": "38b61feab2fd7934e05cbe9f68baa308978a5e3b7f85c1913bb8ae89b8ef8b97"
     },
     {
      "path": "mp/hand_landmarker.task",
